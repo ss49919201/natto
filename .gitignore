@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Wrangler
+.wrangler/
+dist/
+worker/
+
+# Environment variables
+.env
+.dev.vars
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
