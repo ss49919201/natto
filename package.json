@@ -1,23 +1,33 @@
 {
   "name": "natto",
   "version": "0.1.0",
-  "description": "OpenTelemetry Trace Viewer on Cloudflare Workers",
+  "description": "OpenTelemetry Trace Viewer for Local/Docker environments",
   "main": "src/index.ts",
+  "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
-    "start": "wrangler dev"
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc"
   },
-  "keywords": ["opentelemetry", "cloudflare-workers", "trace-viewer"],
+  "keywords": [
+    "opentelemetry",
+    "trace-viewer",
+    "docker",
+    "local"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
+    "@hono/node-server": "^1.0.0",
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/otlp-transformer": "^0.208.0",
+    "@opentelemetry/sdk-trace-base": "^2.2.0",
     "hono": "^4.0.0",
     "protobufjs": "^7.0.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.0.0",
+    "@types/node": "^20.0.0",
     "typescript": "^5.0.0",
-    "wrangler": "^3.0.0"
+    "tsx": "^4.0.0"
   }
 }
